@@ -6,7 +6,7 @@ url: "/projects/"
 
 ## Agentic Security & Research Tooling
 
-### PRAETOR: An Agentic Web/API Vulnerability Research Harness
+### [PRAETOR: An Agentic Web/API Vulnerability Research Harness](/post/offensive/praetor-agentic-vulnerability-research-harness/)
 `Python` · `Strix` · `Model Context Protocol (MCP)` · `LLM Agents` · `Offsecpsy` · `unittest`
 
 A 37-module (~11.7k LOC) Python harness wrapping Strix into a scoped, evidence-first Web/API vulnerability research workflow: 13-stage resumable pipeline, durable target map, impact-ranked focus planner, one-target hunter, blind live validator, reportability gate, 12-pattern chain engine, 33 scoped MCP tools with fail-closed OSINT allowlisting, and 47 unit tests. Driven by **Offsecpsy** (23 playbooks, 48 templates, 48 Nuclei templates, 53 wordlists). Across 24 runs (2.6B tokens, ~$25 model spend), produced 35 validation records (18 confirmed) and four validated, report-ready findings (3 High, 1 Medium: `CWE-647`, `CWE-306`, `CWE-639`, `CWE-918`).

@@ -2,6 +2,13 @@
 {{ if eq .RelPermalink "/page/certs/" }}
 <script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
 {{ end }}
+{{ if strings.Contains .RawContent "```mermaid" }}
+<script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.12.2/+esm';
+    const scheme = document.documentElement.dataset.scheme === 'dark' ? 'dark' : 'neutral';
+    mermaid.initialize({ startOnLoad: true, theme: scheme });
+</script>
+{{ end }}
 <link rel="preconnect" href="https://cloud.umami.is">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

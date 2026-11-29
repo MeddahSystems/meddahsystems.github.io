@@ -164,6 +164,17 @@ code {
     background: rgba(75, 107, 148, 0.16) !important;
 }
 
+pre.mermaid {
+    background: var(--card-background);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 2.4rem 0;
+    text-align: center;
+    overflow-x: auto;
+    font-family: 'Inter', sans-serif !important;
+}
+
 /* ==========================================================================
    ARTICLE CONTENT
    ========================================================================== */
