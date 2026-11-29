@@ -11,39 +11,63 @@
    CSS CUSTOM PROPERTIES — Light mode (default)
    ========================================================================== */
 :root {
-    /* Accent: Professional Indigo/Blue */
-    --accent-color:          #2563eb;
-    --accent-color-rgb:      37, 99, 235;
-    --accent-secondary:      #0891b2;
-    --accent-secondary-rgb:  8, 145, 178;
-    --accent-hover:          #1d4ed8;
+    /* Editorial Cybersecurity Brand Palette */
+    --brand-primary:         #1E242B;
+    --brand-accent:          #2C3E55;
+    --brand-accent-hover:    #4B6B94;
+    --severity-critical:     #991B1B;
+    --severity-medium:       #D97706;
+    --severity-remediated:   #065F46;
+
+    /* Accent: Understated Steel-Blue */
+    --accent-color:          #2C3E55;
+    --accent-color-rgb:      44, 62, 85;
+    --accent-secondary:      #1E242B;
+    --accent-secondary-rgb:  30, 36, 43;
+    --accent-hover:          #4B6B94;
 
     /* Surfaces */
-    --surface-glass:         rgba(37, 99, 235, 0.04);
-    --border-subtle:         rgba(37, 99, 235, 0.10);
-    --border-hover:          rgba(37, 99, 235, 0.30);
+    --surface-glass:         rgba(44, 62, 85, 0.04);
+    --border-subtle:         rgba(30, 36, 43, 0.12);
+    --border-hover:          rgba(44, 62, 85, 0.35);
 
     /* Glows — subtle in light mode */
-    --glow-sm:               0 0 0 3px rgba(37, 99, 235, 0.10);
-    --glow-md:               0 4px 16px rgba(37, 99, 235, 0.15);
+    --glow-sm:               0 0 0 3px rgba(44, 62, 85, 0.10);
+    --glow-md:               0 4px 16px rgba(30, 36, 43, 0.12);
 
     --transition-smooth:     cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+[data-scheme="light"] {
+    --body-background:       #F8FAFC;
+    --card-background:       #FFFFFF;
+    --card-border:           #E2E8F0;
+    --accent-color:          #2C3E55;
+    --card-text-color-main:  #1E242B;
+}
+
 /* Dark mode overrides */
 [data-scheme="dark"] {
-    --accent-color:          #60a5fa;
-    --accent-color-rgb:      96, 165, 250;
-    --accent-secondary:      #38bdf8;
-    --accent-secondary-rgb:  56, 189, 248;
-    --accent-hover:          #93c5fd;
+    --body-background:          #11151A;
+    --body-text-color:          #CBD5E1;
+    --card-background:          #181E24;
+    --card-border:              #28313B;
+    --card-text-color-main:     #F1F5F9;
+    --card-text-color-secondary:#94A3B8;
+    --card-text-color-tertiary: #64748B;
+    --card-separator-color:     #28313B;
+    --accent-color:             #4B6B94;
+    --accent-color-rgb:         75, 107, 148;
+    --accent-secondary:         #7FA1CC;
+    --accent-secondary-rgb:     127, 161, 204;
+    --accent-hover:             #7FA1CC;
 
-    --surface-glass:         rgba(96, 165, 250, 0.05);
-    --border-subtle:         rgba(96, 165, 250, 0.10);
-    --border-hover:          rgba(96, 165, 250, 0.30);
+    --surface-glass:            rgba(75, 107, 148, 0.10);
+    --border-subtle:            #28313B;
+    --border-hover:             rgba(127, 161, 204, 0.50);
 
-    --glow-sm:               0 0 12px rgba(96, 165, 250, 0.20);
-    --glow-md:               0 4px 24px rgba(96, 165, 250, 0.15);
+    --glow-sm:                  0 0 12px rgba(75, 107, 148, 0.20);
+    --glow-md:                  0 4px 24px rgba(0, 0, 0, 0.45);
 }
 
 /* ==========================================================================
@@ -133,6 +157,11 @@ code {
     padding: 2px 6px;
     border-radius: 4px;
     font-size: 1.4rem !important;
+}
+
+[data-scheme="dark"] code {
+    color: #93B4DC !important;
+    background: rgba(75, 107, 148, 0.16) !important;
 }
 
 /* ==========================================================================
@@ -281,19 +310,24 @@ main { animation: fadeInUp 0.35s var(--transition-smooth); }
    ========================================================================== */
 
 /* Prevent gradient text from bleeding into homepage section headings */
-.portfolio-hero h1,
+.portfolio-hero h1 {
+    background: none !important;
+    -webkit-text-fill-color: unset !important;
+    color: var(--card-text-color-main) !important;
+    display: block !important;
+}
 .section-title {
     background: none !important;
     -webkit-text-fill-color: unset !important;
-    color: inherit !important;
+    color: var(--card-text-color-secondary) !important;
     display: block !important;
 }
 
 /* ── HERO ─────────────────────────────────────────── */
 .portfolio-hero {
-    padding: 5rem 0 4rem;
+    padding: 3.6rem 0 3.2rem;
     border-bottom: 1px solid var(--border-subtle);
-    margin-bottom: 4.8rem;
+    margin-bottom: 3.6rem;
 }
 .hero-inner { max-width: 72rem; }
 
@@ -339,13 +373,37 @@ main { animation: fadeInUp 0.35s var(--transition-smooth); }
     -webkit-text-fill-color: transparent;
     background-clip: text;
 }
+[data-scheme="dark"] .hero-name-accent {
+    background: linear-gradient(135deg, #7FA1CC, #A3C0E4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
 
 .hero-title {
+    font-size: clamp(3.2rem, 6vw, 5.2rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+    color: var(--card-text-color-main);
+    margin: 0 0 0.8rem;
+}
+.hero-subtitle {
     font-size: 1.9rem;
+    font-weight: 600;
+    color: var(--accent-color);
+    margin: 0 0 0.8rem;
+    letter-spacing: -0.01em;
+}
+[data-scheme="dark"] .hero-subtitle {
+    color: #8BA8CC;
+}
+.hero-credential {
+    font-size: 1.45rem;
     font-weight: 500;
     color: var(--card-text-color-secondary);
     margin: 0 0 2rem;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.005em;
 }
 .hero-sep { color: var(--accent-color); font-weight: 700; margin: 0 4px; }
 
@@ -406,6 +464,37 @@ main { animation: fadeInUp 0.35s var(--transition-smooth); }
     background: var(--surface-glass);
     border-color: var(--accent-color) !important;
     transform: translateY(-1px);
+}
+
+[data-scheme="dark"] .cta-primary {
+    background: #E2E8F0;
+    color: #11151A !important;
+    border: 1px solid #F8FAFC;
+}
+[data-scheme="dark"] .cta-primary:hover {
+    background: #FFFFFF;
+    border-color: #FFFFFF;
+    color: #11151A !important;
+}
+[data-scheme="dark"] .cta-secondary {
+    background: var(--card-background);
+    color: #E2E8F0 !important;
+    border: 1px solid #3B4958 !important;
+}
+[data-scheme="dark"] .cta-secondary:hover {
+    background: #222B35;
+    border-color: #7FA1CC !important;
+    color: #FFFFFF !important;
+}
+[data-scheme="dark"] .deliverable-download-box .btn-primary {
+    background: #E2E8F0 !important;
+    color: #11151A !important;
+    border: 1px solid #F8FAFC;
+}
+[data-scheme="dark"] .deliverable-download-box .btn-secondary {
+    background: var(--card-background) !important;
+    color: #E2E8F0 !important;
+    border-color: #3B4958 !important;
 }
 
 /* ── METRICS STRIP ────────────────────────────────── */
@@ -557,7 +646,7 @@ a.project-card--link::after { display: none !important; }
 @media (max-width: 640px) { .project-card--featured { grid-column: span 1; } }
 
 .project-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.2rem; }
-.project-icon { font-size: 2rem; line-height: 1; }
+.project-icon { color: var(--accent-color); display: flex; align-items: center; line-height: 1; }
 .project-meta { display: flex; flex-direction: column; gap: 2px; }
 .project-type {
     font-size: 1.1rem;
@@ -640,9 +729,10 @@ a.project-card--link:hover .project-title { color: var(--accent-color) !importan
 }
 .finding-item:hover { border-color: var(--border-hover); }
 .finding-severity { font-size: 1.3rem; font-weight: 700; letter-spacing: 0.04em; padding-top: 2px; }
-.finding-item--critical .finding-severity { color: #dc2626; }
+.finding-item--critical .finding-severity { color: var(--severity-critical); }
 .finding-item--high     .finding-severity { color: #ea580c; }
-.finding-item--medium   .finding-severity { color: #ca8a04; }
+.finding-item--medium   .finding-severity { color: var(--severity-medium); }
+.badge-remediated { color: var(--severity-remediated); }
 .finding-desc { font-size: 1.5rem; line-height: 1.65; color: var(--card-text-color-secondary); }
 
 /* ── CERT STRIP ───────────────────────────────────── */

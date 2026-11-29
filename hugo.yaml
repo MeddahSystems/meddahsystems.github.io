@@ -13,8 +13,7 @@ params:
     rssFullContent: true
 
     sidebar:
-        emoji: 🛡️
-        subtitle: Cybersecurity Engineer | Cloud Security | Offensive Security
+        subtitle: "Application, API & Cloud Security Researcher | Systems Engineer"
         avatar:
             enabled: true
             local: true
@@ -27,7 +26,7 @@ params:
             src: img/og.webp
 
     footer:
-        copyright: MEDDAH Mohamed // Cloud Security
+        copyright: "Mohamed Meddah // Research & Systems Engineering"
 
     colorScheme:
         toggle: true
@@ -47,56 +46,37 @@ params:
     comments:
         enabled: false
 
+    widgets:
+        homepage: []
+        page:
+            - type: toc
+
 menu:
     main:
-        - identifier: about
-          name: About
-          url: /page/about/
-          weight: 1
+        - identifier: research
+          name: "Research"
+          url: "/"
+          weight: 10
+          params:
+              icon: terminal
+        - identifier: sample-assessment
+          name: "Sample Assessment"
+          url: "/sample-report/"
+          weight: 20
+          params:
+              icon: file-text
+        - identifier: engineering-labs
+          name: "Engineering Labs"
+          url: "/projects/"
+          weight: 30
+          params:
+              icon: server
+        - identifier: about-cv
+          name: "About & CV"
+          url: "/page/resume/"
+          weight: 40
           params:
               icon: user
-        - identifier: writeups
-          name: Write-ups
-          url: /post/offensive/
-          weight: 2
-          params:
-              icon: messages
-        - identifier: blog
-          name: Blog
-          url: /post/
-          weight: 3
-          params:
-              icon: clock
-        - identifier: resume
-          name: Resume
-          url: /page/resume/
-          weight: 4
-          params:
-              icon: link
-        - identifier: certs
-          name: Certifications
-          url: /page/certs/
-          weight: 5
-          params:
-              icon: hash
-        - identifier: archives
-          name: Archives
-          url: /page/archives/
-          weight: 6
-          params:
-              icon: archives
-        - identifier: contact
-          name: Contact
-          url: /page/contact/
-          weight: 7
-          params:
-              icon: link
-        - identifier: rss
-          name: RSS Feed
-          url: /index.xml
-          weight: 8
-          params:
-              icon: hash
     social:
         - identifier: pgp
           name: PGP Public Key

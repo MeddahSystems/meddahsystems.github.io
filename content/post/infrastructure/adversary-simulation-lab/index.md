@@ -1,7 +1,7 @@
 ---
 title: "Adversary Simulation & Detection Engineering Lab"
 date: 2026-08-01
-draft: false
+draft: true
 tags: ["Azure", "Sentinel", "KQL", "MITRE ATT&CK", "Terraform", "Red Team"]
 categories: ["infrastructure"]
 description: "5 end-to-end attack chains across 13 MITRE ATT&CK techniques with full KQL detection coverage in Microsoft Sentinel."

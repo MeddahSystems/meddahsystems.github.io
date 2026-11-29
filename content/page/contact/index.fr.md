@@ -1,13 +1,12 @@
 ---
 title: "Contact"
 url: "/page/contact/"
-description: "Entrer en contact avec Mohamed MEDDAH"
+description: "Recherche indépendante en vulnérabilités logicielles, sécurité des API et ingénierie des infrastructures réseau et cloud."
 ---
 
 ## Entrer en Contact
 
-Disponible pour des opportunités en **sécurité cloud**, **infrastructure**, et **test d'intrusion**
-dans des environnements réglementés EU. Ouvert à la relocalisation et au télétravail.
+Recherche indépendante en vulnérabilités logicielles, sécurité des API et ingénierie des infrastructures réseau et cloud.
 
 **Email:** [mohamed@meddah.systems](mailto:mohamed@meddah.systems)
 

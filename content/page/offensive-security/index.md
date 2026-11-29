@@ -4,8 +4,6 @@ url: "/page/offensive-security/"
 description: "Web & API penetration testing, AD attacks, bug bounty research on HackerOne, Intigriti and Bugcrowd."
 ---
 
-> 🚧 **Additional write-ups and methodology notes coming soon.**
-
 ## Core Skill Areas
 
 **Web & API Security**

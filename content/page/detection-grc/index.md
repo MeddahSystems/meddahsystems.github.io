@@ -4,8 +4,6 @@ url: "/page/detection-grc/"
 description: "SIEM engineering with Sentinel & Wazuh, KQL threat hunting, ISO 27001, DORA, NIS2 compliance."
 ---
 
-> 🚧 **KQL detection rules, ISMS templates, and case studies coming soon.**
-
 ## Core Areas
 
 **SIEM & Threat Hunting**
@@ -32,4 +30,4 @@ description: "SIEM engineering with Sentinel & Wazuh, KQL threat hunting, ISO 27
 
 ## Featured Project
 
-→ [Adversary Simulation & Detection Engineering Lab](/post/infrastructure/adversary-simulation-lab/)
+→ [Adversary Simulation & Detection Engineering Lab](/projects/)

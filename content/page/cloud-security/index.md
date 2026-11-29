@@ -4,8 +4,6 @@ url: "/page/cloud-security/"
 description: "Azure CSPM, Defender for Cloud, AWS Security, Terraform IaC, Zero Trust architecture."
 ---
 
-> 🚧 **Detailed skills breakdown and case studies coming soon.**
-
 ## Core Areas
 
 **Microsoft Azure**
@@ -30,4 +28,4 @@ description: "Azure CSPM, Defender for Cloud, AWS Security, Terraform IaC, Zero 
 
 ## Featured Project
 
-→ [Adversary Simulation & Detection Engineering Lab](/post/infrastructure/adversary-simulation-lab/)
+→ [Adversary Simulation & Detection Engineering Lab](/projects/)

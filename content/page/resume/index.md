@@ -1,140 +1,90 @@
 ---
-title: "Resume"
+title: "About & CV"
 url: "/page/resume/"
-description: "mohamed@meddah.systems"
+description: "Mohamed Meddah — Application, API & Cloud Security Researcher, Systems Engineer, and M.E. Candidate in Cybersecurity."
 ---
 
-📄 [Download PDF — English](https://meddah.systems/cv.pdf) &nbsp;|&nbsp; 📄 [Télécharger PDF — Français](https://meddah.systems/cv-fr.pdf)
+# Mohamed Meddah
 
----
+**Application, API & Cloud Security Researcher · Systems Engineer**  
+Master of Engineering Candidate, Cybersecurity & Network Infrastructure (EMSI Marrakech) · Specialized Degree in Networks & Systems Administration (ISTA / OFPPT)
 
-## Mohamed MEDDAH
+Marrakech, Morocco · [mohamed@meddah.systems](mailto:mohamed@meddah.systems) · [GitHub](https://github.com/mrmeddah) · [LinkedIn](https://linkedin.com/in/meddah) · [PGP Key](/pgp.asc)
 
-**Cybersecurity Engineering Student (Bac+5) | Cloud Security | Offensive Security | Bug Bounty**
-
-📍 Marrakech, Morocco · 🌍 Open to relocation · Open to remote  
-📧 mohamed@meddah.systems · [linkedin.com/in/meddah](https://linkedin.com/in/meddah) · [github.com/mrmeddah](https://github.com/mrmeddah) · [meddah.systems](https://meddah.systems)
-
----
-
-## 🎯 Summary
-
-Final-year Cybersecurity Engineering student (Bac+5, EMSI Marrakech) with hands-on experience in cloud security, adversary simulation, and web application penetration testing. Active bug bounty researcher with confirmed critical findings on production targets. AWS Certified Cloud Practitioner · SC-500 in progress.
+<div class="hero-cta-group" style="margin: 1.8rem 0 2.2rem;">
+  <a href="/cv.pdf" class="cta-primary" target="_blank">Download CV — English (PDF)</a>
+  <a href="/cv-fr.pdf" class="cta-secondary" target="_blank">Télécharger CV — Français (PDF)</a>
+  <a href="/sample-report/" class="cta-secondary">View Sample Deliverable</a>
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## Profile
 
-**Offensive Security:** Penetration Testing, Web App & API Security, SSRF, IDOR/BOLA, OAuth 2.0, GraphQL, AD Attacks, NTLM Relay, ADCS Abuse, Privilege Escalation; Burp Suite Pro, BloodHound, Metasploit, Nmap, Subfinder, Amass, httpx, ffuf, Shodan, truffleHog
+My background started in systems and network administration before moving into offensive security and cloud architecture. Having built, segmented, and hardened production infrastructure, I approach application and cloud security from the trust boundaries up: looking at how identity, authorization, routing, and deployment assumptions fail under real-world pressure.
 
-**Cloud & Infrastructure:** Azure CSPM, Defender for Cloud, Entra ID, Conditional Access, Managed Identities, IAM, RBAC, PAM, Key Vault; AWS (EC2, VPC, IAM, S3, GuardDuty, Security Hub); Terraform IaC, Ansible CIS benchmark hardening, Docker, GNS3, Wireshark
-
-**Detection, GRC & Standards:** SIEM (Microsoft Sentinel, Wazuh), KQL log analysis, Vulnerability Management (Trivy, OpenVAS), STRIDE Threat Modeling, MITRE ATT&CK, OWASP Top 10, CWE, Zero Trust, DORA, NIS2, ISO 27001, NIST CSF
-
-**Development & Secure SDLC:** Python, Bash, PowerShell, JavaScript, Java, Go, C++; Django, React, Node.js; SAST/DAST, DevSecOps pipelines; Linux (Debian/Ubuntu/Kali), Windows Server, Active Directory
+Currently a **Master of Engineering (M.E.) Candidate in Cybersecurity & Network Infrastructure** at EMSI Marrakech, my work spans manual Web/API vulnerability research, agentic security tooling, cloud infrastructure security, and detection engineering.
 
 ---
 
-## 💼 Professional Experience
+## What I Do
 
-### IT Security Intern
-**Municipal ICT Logistics Department** · El Kelaa des Sraghna, Morocco · July 2026 – September 2026
-
-- Designed and deployed a proof-of-concept hybrid cloud security infrastructure to digitise fleet, fuel voucher, and equipment management previously handled on paper.
-- Stack: Azure (App Service, PostgreSQL, Key Vault), Terraform IaC, Ansible CIS benchmark hardening, Keycloak SSO/OIDC, WireGuard, Wazuh SIEM; vulnerability management via Trivy and OpenVAS.
-- Produced ISO 27001:2022 ISMS documentation: STRIDE threat modeling, risk register, Statement of Applicability (93 controls), incident response playbook; aligned to Morocco Law 05-20 & Law 09-08.
-
-### Development & Systems Administration Intern
-**Municipality of El Kelaa des Sraghna** · El Kelaa, Morocco · August 2025 – September 2025
-
-- Built a full-stack citizen ticket management application integrated with the national Chikaya platform; automatic routing to departments via RBAC; Django REST, React, Linux administration.
-
-### Independent Contractor — Data Curator
-**Veeva Systems** · Remote · March 2024 – September 2024
-
-- Delivered high-accuracy data validation across pharmaceutical CRM pipelines in a fully remote, cross-functional team environment.
-- Maintained compliance standards and data integrity across multi-client deliverables under structured SLA expectations.
-
-### IT Infrastructure Intern
-**Menara Prefa** · Marrakech, Morocco · April 2024 – May 2024
-
-- Deployed pfSense firewall (packet filtering, NAT, segmentation) and site-to-site IPsec VPN for inter-site corporate connectivity.
+* **Application & API Vulnerability Research:** Manual grey-box testing focused on multi-tenant authorization flaws (BOLA/IDOR), OAuth 2.0 / OIDC SSO account takeover chains, Server-Side Request Forgery (SSRF), and business logic bypasses across SaaS and enterprise APIs.
+* **Agentic Security Tooling:** Building scoped, evidence-driven research harnesses that combine LLM orchestration with deterministic scope enforcement, blind validation, and reproducible reporting.
+* **Cloud & Infrastructure Security:** Architecting and hardening hybrid cloud environments using Terraform IaC, Ansible CIS benchmarks, Entra ID / Keycloak SSO, WireGuard, and SIEM detection engineering (Microsoft Sentinel KQL, Wazuh).
+* **Network & Systems Engineering:** Designing and troubleshooting Linux/Windows environments, Active Directory, pfSense/IPsec segmentation, and BGP EVPN/VXLAN datacenter fabrics.
 
 ---
 
-## 🏗️ Projects
+## Selected Achievements & Engineering Work
 
-### Adversary Simulation & Detection Engineering Lab
-*Azure · Terraform · Sentinel · KQL · Containerlab · Sysmon · Mimikatz · Impacket · AADInternals · ROADtools · Python · PowerShell · Aug 2026*
+### PRAETOR: An Agentic Web/API Vulnerability Research Harness (2026)
+*Python · Strix · Model Context Protocol (MCP) · LLM Agents · JSON · unittest*
 
-- Executed 5 end-to-end attack chains across 13 MITRE ATT&CK techniques: phishing-to-domain compromise, Entra ID identity attack paths, cloud misconfiguration exfiltration, on-prem-to-cloud lateral movement via PRT abuse, and persistence via backdoor Service Principal.
-- Engineered KQL detection rules in Sentinel per TTP with false positive analysis; produced a coverage map across 5 chains with gap analysis identifying bypass-capable blind spots; authored incident response write-ups per technique.
+Built a 37-module (~11.7k LOC) Python harness wrapping Strix into a scoped, evidence-first Web/API vulnerability research workflow, driven by **Offsecpsy** (my 23-playbook offensive-security methodology with 48 templates, 48 Nuclei templates, and 53 wordlists).
+* Engineered a 13-stage resumable pipeline with a durable target map, impact-ranked focus planner, one-target hunter, blind validator, reportability gate, 12-pattern chain engine, and cross-run memory.
+* Implemented 33 scoped MCP tools and 47 unit tests with independent scope enforcement in both the MCP layer and validator, fail-closed OSINT allowlisting, operator approval gates for destructive actions, and explicit delimiting of target-controlled text.
+* Evaluated across 24 runs (2.6B tokens, ~$25 model spend), producing 35 validation records (18 confirmed, 4 rejected, 13 inconclusive) and 19 triage records, including four validated, report-ready findings: three High and one Medium (`CWE-647`, `CWE-306`, `CWE-639`, `CWE-918`).
 
-### DevSecOps CI/CD Security Pipeline — Secure SDLC
-*Python · GitHub Actions · Trivy · Semgrep · OWASP ZAP · truffleHog · Docker · 2026*
+### Vulnerability Research & Bug Bounty (HackerOne · Intigriti · Bugcrowd)
+Active independent researcher across public and private programs (targets anonymized per disclosure terms):
+* **Critical (CVSS 9.1) — SaaS Platform:** Chained unauthenticated account creation with a production Django `DEBUG` traceback leaking AWS and PostgreSQL credentials plus a live JWT, leading to cross-tenant BOLA/IDOR PII exfiltration (`CWE-200`, `CWE-284`).
+* **Critical — Global E-Commerce Infrastructure:** Identified unauthenticated exposure of live AI API keys, search credentials, and internal endpoints (`CWE-548`).
+* **High — Artifact Repository (GitLab SSO):** Exploited an OAuth `redirect_uri` validation bypass yielding 1-click account takeover (`CWE-601`).
+* **High (CVSS 8.2) — Global Advertising Platform:** Bypassed Host header authentication to achieve unauthenticated SSRF against a live internal Kubernetes microservice (`CWE-918`).
 
-- Engineered a Secure SDLC pipeline integrating SAST (Semgrep), DAST (OWASP ZAP), secrets scanning (truffleHog), and container image scanning (Trivy); gates reject builds on critical CVEs or exposed credentials.
-- Automated vulnerability management reporting per build with severity triage and remediation tracking; pipeline deployable as GitHub Actions workflow.
-
-### Zero-Trust Distributed Storage System
-*Go · Java · libsodium · AES-256-GCM · Attribute-Based Encryption (ABE) · JWT · May 2026*
-
-- Built a content-addressed distributed storage system (mini-IPFS) with client-side AES-256-GCM encryption (libsodium), Merkle DAG integrity verification, and 3-node replication with cryptographic access control via ABE and Proxy Re-Encryption.
-- Zero-Trust authentication: JWT Ed25519 Proof-of-Possession, stateless tokens scoped per operation and CID, nonce-based anti-replay (TTL 30s); validated against 6 security objectives including node collusion resistance.
-
-### EVPN/VXLAN Spine-Leaf Datacenter Fabric
-*FRRouting · GNS3 · BGP EVPN · OSPF · Linux iproute2 · Wireshark · 2025 – 2026*
-
-- Designed and deployed a full EVPN/VXLAN overlay on GNS3 using FRRouting (BGP EVPN, OSPF underlay); identified and documented native VXLAN attack surface including BGP route poisoning and frame injection vectors.
+### Security & Infrastructure Engineering Projects
+* **Adversary Simulation & Detection Engineering Lab (2026):** Executed 5 end-to-end attack chains across 13 MITRE ATT&CK techniques in Azure and Containerlab (Terraform, Impacket, BloodHound, AADInternals), paired with Microsoft Sentinel KQL detection rules and coverage gap analysis.
+* **DevSecOps CI/CD Security Pipeline (2026):** Automated Secure SDLC workflow in GitHub Actions integrating SAST (Semgrep), DAST (OWASP ZAP), secrets scanning (truffleHog), and container CVE scanning (Trivy) with strict build gates.
+* **Zero-Trust Distributed Storage System (2026):** Content-addressed mini-IPFS in Go and Java featuring client-side AES-256-GCM encryption (`libsodium`), Merkle DAG integrity, 3-node replication, Attribute-Based Encryption (ABE), and Ed25519 JWT Proof-of-Possession anti-replay.
+* **EVPN/VXLAN Spine-Leaf Datacenter Fabric (2025–2026):** Built a BGP EVPN overlay on an OSPF underlay using Linux networking and FRRouting in GNS3, validated via Wireshark with documented BGP route-poisoning and frame-injection attack surfaces ([Read Walkthrough](/post/infrastructure/evpn-vxlan-datacenter-fabric/)).
 
 ---
 
-## 🐛 Bug Bounty & Security Research
+## Industry & Infrastructure Experience
 
-**Active Researcher — HackerOne | Intigriti | Bugcrowd** (public and private programs) · Mar. 2024 – Present
-
-| Severity | Finding |
-|----------|---------|
-| **Critical (CVSS 9.1)** | Unauthenticated account creation → Django DEBUG exposing cloud credentials & JWT secrets → BOLA/IDOR full attendee PII exfiltration (CWE-200, CWE-284) |
-| **High — OAuth ATO** | `redirect_uri` validation bypass on GitLab SSO flow — 1-click account takeover on an artifact repository via authorization code grant misconfiguration |
-| **High — SSRF** | Host Header auth bypass on a global advertising platform; reached live Kubernetes microservice returning production data (CWE-918) |
-| **Medium — Info Disclosure** | Exposed Swagger UI, Spring Boot Actuator, internal IP leakage on enterprise IoT/B2B SaaS; extracted API constants from obfuscated JS bundles |
-| **Medium — Credential Exposure** | Unauthenticated AI API keys, search credentials, and internal endpoints live on global e-commerce infrastructure (CWE-548) |
-
-**Methodology:** Subfinder, Amass, httpx, Shodan, Feroxbuster, ffuf, gau, Katana, truffleHog, Burp Suite Professional; OWASP Top 10, OWASP API Security Top 10, CWE classification.
+| Role & Organization | Period | Key Contributions |
+| :--- | :--- | :--- |
+| **Information Security Intern** — Municipality of El Kelaa des Sraghna (ICT Logistics) | Jul 2026 – Sep 2026 | Architected a hybrid Azure PoC (App Service, PostgreSQL, Key Vault) via Terraform IaC; hardened hosts with Ansible CIS benchmarks; deployed Wazuh SIEM, Keycloak SSO/OIDC, and WireGuard; ran Trivy/OpenVAS vulnerability management; authored ISO 27001:2022 ISMS documentation (STRIDE, risk register, 93-control SoA, IR playbook) aligned with Moroccan Laws 05-20 and 09-08. |
+| **Systems Development & Administration Intern** — Municipality of El Kelaa des Sraghna | Aug 2025 – Sep 2025 | Built a Django REST and React citizen request platform integrated with the national Chikaya workflow with RBAC department routing and Linux administration. |
+| **Independent Contractor (Data Curator)** — Veeva Systems (Remote) | Mar 2024 – Sep 2024 | Delivered high-accuracy data validation and compliance integrity across multi-client pharmaceutical CRM pipelines under SLA expectations. |
+| **IT Infrastructure Intern** — Menara Prefa | Apr 2024 – May 2024 | Deployed pfSense firewalling (packet filtering, NAT, segmentation), site-to-site IPsec VPN, and enterprise LAN switching/routing. |
 
 ---
 
-## 🏁 CTF & Labs
+## Core Technical Stack
 
-- **SecDojo National CTF:** Ranked #100 / 3,500+ participants — top 3% nationally. Techniques: LSASS credential dump, BloodHound attack paths, ADCS ESC11, NTLM relay.
-- **AD Lab (AD105):** BloodHound, ADCS ESC11, NTLM relay, LSASS dumping, privilege escalation paths.
-- **MCP/Prompt Injection Lab (NebulaAssist):** Full attack chain — SSE token extraction, prompt injection, hidden tool enumeration.
-
----
-
-## 🎓 Education
-
-| Period | Degree | Institution |
-|--------|--------|-------------|
-| 2024 – Jun. 2027 (expected) | State Engineer's Degree in Cybersecurity & Network Infrastructure — Bac+5 / EQF Level 7 | EMSI — École Marocaine des Sciences de l'Ingénieur, Marrakech |
-| 2022 – 2024 | Specialized Technician Diploma — Network & Systems Administration | ISTA — Institut Spécialisé de Technologie Appliquée (OFPPT), Marrakech |
+* **Offensive & Application Security:** Web/API Penetration Testing, BOLA/IDOR, OAuth 2.0 / OIDC, SSRF, GraphQL, Active Directory (BloodHound, ADCS, NTLM Relay), Burp Suite Pro, Nuclei, ffuf, httpx, Subfinder, Amass, truffleHog, Semgrep, OWASP ZAP.
+* **Cloud, IaC & Detection:** Microsoft Azure (Entra ID, Key Vault, App Service, Sentinel, KQL), AWS (EC2, VPC, IAM, S3, GuardDuty), Terraform, Ansible (CIS Benchmarks), Docker, GitHub Actions, Wazuh SIEM, Trivy, OpenVAS, Sysmon.
+* **Networking & Systems:** Linux (Debian/Ubuntu/Kali), Windows Server, Active Directory, BGP, OSPF, EVPN/VXLAN, pfSense, WireGuard, IPsec VPN, Wireshark, GNS3, FRRouting.
+* **Engineering & Languages:** Python, Go, Java, JavaScript, Bash, PowerShell, Django REST, React, Model Context Protocol (MCP), LLM Agent Harnesses.
 
 ---
 
-## 📜 Certifications
+## Education, Certifications & Distinctions
 
-| Certification | Issuer | Date |
-|---------------|--------|------|
-| AWS Certified Cloud Practitioner (CLF-C02) | Amazon Web Services | Jul. 2026 |
-| Microsoft Certified: AI & Cloud Security Engineer Associate (SC-500) | Microsoft | In progress — expected Sep. 2026 |
-
----
-
-## 🌍 Languages
-
-| Language | Level |
-|----------|-------|
-| Arabic (Darija) | Native |
-| French | Professional proficiency (CEFR B2) |
-| English | Professional proficiency (CEFR C1) |
+* **Master of Engineering (M.E.) Candidate in Cybersecurity & Network Infrastructure** — EMSI Marrakech (2024 – Expected Mid-2027)
+* **Specialized Technician Diploma in Network & Systems Administration** — ISTA / OFPPT Marrakech (2022 – 2024)
+* **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services (July 2026) · [Verification](/page/certs/)
+* **SecDojo National CTF (DGSSI)** — Ranked #100 / 3,500+ participants nationally (Top 3%, April 2026)
+* **Languages:** Arabic (Native), French (Professional — CEFR B2), English (Professional — CEFR C1)

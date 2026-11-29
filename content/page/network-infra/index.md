@@ -4,8 +4,6 @@ url: "/page/network-infra/"
 description: "BGP, OSPF, EVPN/VXLAN fabric design, pfSense, GNS3 lab environments at CCNA/CCNP level."
 ---
 
-> 🚧 **Additional lab write-ups and topology diagrams coming soon.**
-
 ## Core Areas
 
 **Routing Protocols**

@@ -2,4 +2,4 @@
 title: "Latest Research & Operations"
 layout: "home"
 ---
-Security research, cloud security tooling, and technical write-ups by Mohamed Meddah — Cybersecurity Engineer specializing in Cloud, offensive security, and Infra defensive tooling.
+Application, API & Cloud Security Researcher · Systems Engineer — Documenting independent vulnerability research, multi-tenant authorization logic, and cloud infrastructure engineering by Mohamed Meddah.

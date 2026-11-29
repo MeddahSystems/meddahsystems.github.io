@@ -1,7 +1,7 @@
 ---
 title: "DevSecOps CI/CD Security Pipeline"
 date: 2026-08-01
-draft: false
+draft: true
 tags: ["DevSecOps", "GitHub Actions", "Trivy", "Semgrep", "OWASP ZAP", "Docker"]
 categories: ["infrastructure"]
 description: "A Secure SDLC pipeline integrating SAST, DAST, secrets scanning, and container scanning — gates reject builds on critical CVEs."

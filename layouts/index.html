@@ -1,51 +1,182 @@
 {{ define "main" }}
 
 <!-- ============================================================
-     HERO SECTION
+     1. HERO SECTION
      ============================================================ -->
 <section class="portfolio-hero">
     <div class="hero-inner">
-        <div class="hero-badge">
-            <span class="badge-dot"></span>
-            Open to Opportunities · EU · Remote
-        </div>
-
-        <h1 class="hero-name">Mohamed <span class="hero-name-accent">MEDDAH</span></h1>
-
-        <p class="hero-title">Cloud Security Engineer <span class="hero-sep">&</span> Infrastructure Specialist</p>
-
+        <h1 class="hero-title">Mohamed <span class="hero-name-accent">Meddah</span></h1>
+        <p class="hero-subtitle">Application, API &amp; Cloud Security Researcher · Systems Engineer</p>
+        <p class="hero-credential">Master of Engineering Candidate, Cybersecurity (EMSI) · Background in Networks &amp; Systems Administration</p>
         <p class="hero-summary">
-            Final-year Cybersecurity Engineering student <span class="hero-tag">Bac+5 · EQF Level 7</span>
-            with hands-on experience in cloud security architecture, adversary simulation, and web application penetration testing.
-            Active bug bounty researcher with confirmed <strong>critical</strong> findings on production targets.
+            Documenting independent vulnerability research, multi-tenant authorization logic (BOLA/IDOR), OAuth/SSO flows, and cloud infrastructure security. Bridging deep systems administration with manual application security testing.
         </p>
-
-        <div class="hero-cta-group">
-            <a href="/page/resume/" class="cta-primary">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 17H7a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h2"/><path d="M15 7h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2"/><line x1="12" y1="7" x2="12" y2="17"/></svg>
-                View Resume
-            </a>
-            <a href="/cv.pdf" class="cta-secondary" target="_blank">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                Download CV
-            </a>
-            <a href="/page/contact/" class="cta-secondary">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                Contact
-            </a>
-        </div>
     </div>
 </section>
 
-
 <!-- ============================================================
-     EXPERTISE AREAS
- — all cards link to skill pages
+     2. FEATURED ENGINEERING & RESEARCH
      ============================================================ -->
 <section class="portfolio-section">
     <h2 class="section-title">
         <span class="section-title-line"></span>
-        Expertise
+        Featured Engineering &amp; Research
+        <a href="/projects/" class="section-link">All Labs →</a>
+    </h2>
+    <div class="projects-grid">
+        <a href="/projects/" class="project-card project-card--featured project-card--link">
+            <div class="project-header">
+                <div class="project-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7l5 5l-5 5"/><path d="M12 19l7 0"/></svg>
+                </div>
+                <div class="project-meta">
+                    <span class="project-type">Agentic Security Tooling</span>
+                    <span class="project-date">2026</span>
+                </div>
+            </div>
+            <h3 class="project-title">PRAETOR: Agentic Web/API Vulnerability Research Harness</h3>
+            <p class="project-desc">37-module (~11.7k LOC) Python harness wrapping Strix into a scoped, evidence-first Web/API workflow: 13-stage resumable pipeline, 33 scoped MCP tools, blind live validator, reportability gate, 12-pattern chain engine, and cross-run memory, driven by Offsecpsy (23 playbooks). Produced 35 validation records and 4 validated, report-ready findings (3 High, 1 Medium) across 24 runs.</p>
+            <div class="project-stack">
+                <span>Python</span><span>Strix</span><span>MCP</span><span>LLM Agents</span><span>Offsecpsy</span><span>unittest</span>
+            </div>
+        </a>
+        <a href="/projects/" class="project-card project-card--link">
+            <div class="project-header">
+                <div class="project-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                </div>
+                <div class="project-meta">
+                    <span class="project-type">Adversary Simulation</span>
+                    <span class="project-date">Aug 2026</span>
+                </div>
+            </div>
+            <h3 class="project-title">Adversary Simulation &amp; Detection Engineering Lab</h3>
+            <p class="project-desc">5 end-to-end attack chains across 13 MITRE ATT&amp;CK techniques — phishing-to-domain compromise, Entra ID identity attacks, and on-prem-to-cloud lateral movement via PRT abuse. Full KQL detection coverage map in Sentinel.</p>
+            <div class="project-stack">
+                <span>Azure</span><span>Terraform</span><span>Sentinel</span><span>KQL</span><span>Impacket</span><span>AADInternals</span>
+            </div>
+        </a>
+        <a href="/post/infrastructure/evpn-vxlan-datacenter-fabric/" class="project-card project-card--link">
+            <div class="project-header">
+                <div class="project-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </div>
+                <div class="project-meta">
+                    <span class="project-type">Network Engineering</span>
+                    <span class="project-date">2025–2026</span>
+                </div>
+            </div>
+            <h3 class="project-title">EVPN/VXLAN Spine-Leaf Datacenter Fabric</h3>
+            <p class="project-desc">Full EVPN/VXLAN overlay on GNS3 using FRRouting (BGP EVPN, OSPF underlay) with Wireshark validation and native attack surface documentation including BGP route poisoning vectors.</p>
+            <div class="project-stack">
+                <span>FRRouting</span><span>GNS3</span><span>BGP EVPN</span><span>OSPF</span>
+            </div>
+        </a>
+        <a href="/projects/" class="project-card project-card--link">
+            <div class="project-header">
+                <div class="project-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3"/></svg>
+                </div>
+                <div class="project-meta">
+                    <span class="project-type">Cryptography</span>
+                    <span class="project-date">May 2026</span>
+                </div>
+            </div>
+            <h3 class="project-title">Zero-Trust Distributed Storage System</h3>
+            <p class="project-desc">Mini-IPFS with client-side AES-256-GCM encryption, Merkle DAG integrity, 3-node replication, Attribute-Based Encryption access control, and JWT Ed25519 PoP anti-replay.</p>
+            <div class="project-stack">
+                <span>Go</span><span>Java</span><span>libsodium</span><span>ABE</span><span>JWT</span>
+            </div>
+        </a>
+        <a href="/projects/" class="project-card project-card--link">
+            <div class="project-header">
+                <div class="project-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </div>
+                <div class="project-meta">
+                    <span class="project-type">DevSecOps</span>
+                    <span class="project-date">2026</span>
+                </div>
+            </div>
+            <h3 class="project-title">DevSecOps CI/CD Security Pipeline</h3>
+            <p class="project-desc">Secure SDLC pipeline integrating SAST (Semgrep), DAST (OWASP ZAP), secrets scanning (truffleHog), and container image scanning (Trivy). Gates reject builds on critical CVEs.</p>
+            <div class="project-stack">
+                <span>GitHub Actions</span><span>Trivy</span><span>Semgrep</span><span>OWASP ZAP</span>
+            </div>
+        </a>
+    </div>
+</section>
+
+<!-- ============================================================
+     3. VULNERABILITY RESEARCH & BUG BOUNTY
+     ============================================================ -->
+<section class="portfolio-section">
+    <h2 class="section-title">
+        <span class="section-title-line"></span>
+        Vulnerability Research &amp; Bug Bounty
+        <a href="/post/offensive/" class="section-link">Write-ups →</a>
+    </h2>
+    <div class="bounty-grid">
+        <span class="bounty-platform-badge">
+            <span class="bounty-platform-name">HackerOne</span>
+        </span>
+        <span class="bounty-platform-badge">
+            <span class="bounty-platform-name">Intigriti</span>
+        </span>
+        <span class="bounty-platform-badge">
+            <span class="bounty-platform-name">Bugcrowd</span>
+        </span>
+    </div>
+    <div class="findings-list">
+        <div class="finding-item finding-item--critical">
+            <div class="finding-severity">Critical · CVSS 9.1</div>
+            <div class="finding-desc">SaaS platform: unauthenticated account creation → Django <code>DEBUG</code> cloud credential &amp; JWT secret leak → BOLA/IDOR full PII exfiltration (<code>CWE-639</code>, <code>CWE-215</code>)</div>
+        </div>
+        <div class="finding-item finding-item--critical">
+            <div class="finding-severity">Critical · Credential Exposure</div>
+            <div class="finding-desc">Global e-commerce infrastructure: unauthenticated exposure of live AI API keys, search credentials, and internal endpoints (<code>CWE-548</code>)</div>
+        </div>
+        <div class="finding-item finding-item--high">
+            <div class="finding-severity">High · OAuth ATO</div>
+            <div class="finding-desc">Artifact repository (GitLab SSO): <code>redirect_uri</code> validation bypass leading to 1-click account takeover via authorization code grant misconfiguration (<code>CWE-601</code>)</div>
+        </div>
+        <div class="finding-item finding-item--high">
+            <div class="finding-severity">High · CVSS 8.2 SSRF</div>
+            <div class="finding-desc">Global advertising platform: Host Header auth bypass reaching a live internal Kubernetes microservice returning production data (<code>CWE-918</code>)</div>
+        </div>
+        <div class="finding-item finding-item--medium">
+            <div class="finding-severity">Medium · Info Disclosure</div>
+            <div class="finding-desc">Enterprise IoT/B2B SaaS: exposed Swagger UI, Spring Boot Actuator, internal IP leakage, and API constants extracted from obfuscated JS bundles</div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     4. LATEST WRITE-UPS
+     ============================================================ -->
+<section class="portfolio-section">
+    <h2 class="section-title">
+        <span class="section-title-line"></span>
+        Latest Write-ups
+        <a href="/post/" class="section-link">All Posts →</a>
+    </h2>
+
+    {{ $pages := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
+    {{ $filtered := where $pages "Params.hidden" "!=" true }}
+    <section class="article-list article-list--homepage">
+        {{ range first 3 $filtered }}
+            {{ partial "article-list/default" . }}
+        {{ end }}
+    </section>
+</section>
+
+<!-- ============================================================
+     5. CORE DOMAINS (EXPERTISE)
+     ============================================================ -->
+<section class="portfolio-section">
+    <h2 class="section-title">
+        <span class="section-title-line"></span>
+        Core Domains
     </h2>
     <div class="expertise-grid">
         <a href="/page/cloud-security/" class="expertise-card expertise-card--link">
@@ -92,127 +223,12 @@
 </section>
 
 <!-- ============================================================
-     FEATURED PROJECTS — all cards link to their pages
+     6. CERTIFICATIONS & DISTINCTIONS
      ============================================================ -->
 <section class="portfolio-section">
     <h2 class="section-title">
         <span class="section-title-line"></span>
-        Featured Projects
-    </h2>
-    <div class="projects-grid">
-        <a href="/post/infrastructure/adversary-simulation-lab/" class="project-card project-card--featured project-card--link">
-            <div class="project-header">
-                <div class="project-icon">🔴</div>
-                <div class="project-meta">
-                    <span class="project-type">Adversary Simulation</span>
-                    <span class="project-date">Aug 2026</span>
-                </div>
-            </div>
-            <h3 class="project-title">Adversary Simulation &amp; Detection Engineering Lab</h3>
-            <p class="project-desc">5 end-to-end attack chains across 13 MITRE ATT&amp;CK techniques — phishing-to-domain compromise, Entra ID identity attacks, on-prem-to-cloud lateral movement via PRT abuse. Full KQL detection coverage map in Sentinel.</p>
-            <div class="project-stack">
-                <span>Azure</span><span>Terraform</span><span>Sentinel</span><span>KQL</span><span>Impacket</span><span>AADInternals</span>
-            </div>
-            <div class="project-wip-badge">Write-up in progress</div>
-        </a>
-        <a href="/post/infrastructure/devsecops-pipeline/" class="project-card project-card--link">
-            <div class="project-header">
-                <div class="project-icon">🔒</div>
-                <div class="project-meta">
-                    <span class="project-type">DevSecOps</span>
-                    <span class="project-date">2026</span>
-                </div>
-            </div>
-            <h3 class="project-title">DevSecOps CI/CD Security Pipeline</h3>
-            <p class="project-desc">Secure SDLC pipeline integrating SAST (Semgrep), DAST (OWASP ZAP), secrets scanning (truffleHog), and container image scanning (Trivy). Gates reject builds on critical CVEs.</p>
-            <div class="project-stack">
-                <span>GitHub Actions</span><span>Trivy</span><span>Semgrep</span><span>OWASP ZAP</span>
-            </div>
-            <div class="project-wip-badge">Write-up in progress</div>
-        </a>
-        <a href="/post/infrastructure/zero-trust-storage/" class="project-card project-card--link">
-            <div class="project-header">
-                <div class="project-icon">🛡️</div>
-                <div class="project-meta">
-                    <span class="project-type">Cryptography</span>
-                    <span class="project-date">May 2026</span>
-                </div>
-            </div>
-            <h3 class="project-title">Zero-Trust Distributed Storage System</h3>
-            <p class="project-desc">Mini-IPFS with client-side AES-256-GCM encryption, Merkle DAG integrity, 3-node replication, Attribute-Based Encryption access control, and JWT Ed25519 PoP anti-replay.</p>
-            <div class="project-stack">
-                <span>Go</span><span>Java</span><span>libsodium</span><span>ABE</span><span>JWT</span>
-            </div>
-            <div class="project-wip-badge">Write-up in progress</div>
-        </a>
-        <a href="/post/infrastructure/evpn-vxlan-datacenter-fabric/" class="project-card project-card--link">
-            <div class="project-header">
-                <div class="project-icon">🌐</div>
-                <div class="project-meta">
-                    <span class="project-type">Network Engineering</span>
-                    <span class="project-date">2025–2026</span>
-                </div>
-            </div>
-            <h3 class="project-title">EVPN/VXLAN Spine-Leaf Datacenter Fabric</h3>
-            <p class="project-desc">Full EVPN/VXLAN overlay on GNS3 using FRRouting (BGP EVPN, OSPF underlay) with native attack surface documentation including BGP route poisoning vectors.</p>
-            <div class="project-stack">
-                <span>FRRouting</span><span>GNS3</span><span>BGP EVPN</span><span>OSPF</span>
-            </div>
-        </a>
-    </div>
-</section>
-
-<!-- ============================================================
-     BUG BOUNTY HIGHLIGHT
-     ============================================================ -->
-<section class="portfolio-section">
-    <h2 class="section-title">
-        <span class="section-title-line"></span>
-        Bug Bounty Research
-        <a href="/post/offensive/" class="section-link">Write-ups →</a>
-    </h2>
-    <div class="bounty-grid">
-        <a href="https://hackerone.com" target="_blank" rel="noopener" class="bounty-platform-badge">
-            <span class="bounty-platform-name">HackerOne</span>
-        </a>
-        <a href="https://intigriti.com" target="_blank" rel="noopener" class="bounty-platform-badge">
-            <span class="bounty-platform-name">Intigriti</span>
-        </a>
-        <a href="https://bugcrowd.com" target="_blank" rel="noopener" class="bounty-platform-badge">
-            <span class="bounty-platform-name">Bugcrowd</span>
-        </a>
-    </div>
-    <div class="findings-list">
-        <div class="finding-item finding-item--critical">
-            <div class="finding-severity">Critical · CVSS 9.1</div>
-            <div class="finding-desc">Unauthenticated account creation → Django DEBUG cloud credential leak → BOLA/IDOR full PII exfiltration (CWE-200, CWE-284)</div>
-        </div>
-        <div class="finding-item finding-item--high">
-            <div class="finding-severity">High · OAuth ATO</div>
-            <div class="finding-desc"><code>redirect_uri</code> bypass on GitLab SSO — 1-click account takeover via authorization code grant misconfiguration</div>
-        </div>
-        <div class="finding-item finding-item--high">
-            <div class="finding-severity">High · SSRF</div>
-            <div class="finding-desc">Host Header auth bypass on a global ad platform; reached live Kubernetes microservice returning production data (CWE-918)</div>
-        </div>
-        <div class="finding-item finding-item--medium">
-            <div class="finding-severity">Medium · Info Disclosure</div>
-            <div class="finding-desc">Exposed Swagger UI, Spring Boot Actuator, internal IP leakage on enterprise IoT/B2B SaaS</div>
-        </div>
-        <div class="finding-item finding-item--medium">
-            <div class="finding-severity">Medium · Credential Exposure</div>
-            <div class="finding-desc">Unauthenticated AI API keys &amp; search credentials on global e-commerce infrastructure (CWE-548)</div>
-        </div>
-    </div>
-</section>
-
-<!-- ============================================================
-     CERTIFICATIONS STRIP
-     ============================================================ -->
-<section class="portfolio-section">
-    <h2 class="section-title">
-        <span class="section-title-line"></span>
-        Certifications
+        Certifications &amp; Distinctions
         <a href="/page/certs/" class="section-link">View All &amp; Verify →</a>
     </h2>
     <div class="cert-strip">
@@ -221,36 +237,12 @@
             <div class="cert-name">AWS Certified Cloud Practitioner</div>
             <div class="cert-code">CLF-C02 · Jul. 2026</div>
         </a>
-        <a href="/page/certs/" class="cert-badge-item cert-badge-item--inprogress">
-            <div class="cert-issuer">Microsoft</div>
-            <div class="cert-name">AI &amp; Cloud Security Engineer Associate</div>
-            <div class="cert-code">SC-500 · In Progress</div>
-        </a>
         <a href="/page/certs/" class="cert-badge-item cert-badge-item--ctf">
-            <div class="cert-issuer">SecDojo</div>
+            <div class="cert-issuer">SecDojo (DGSSI)</div>
             <div class="cert-name">National CTF</div>
             <div class="cert-code">Top 3% · #100 / 3,500+</div>
         </a>
     </div>
-</section>
-
-<!-- ============================================================
-     LATEST WRITE-UPS
-     ============================================================ -->
-<section class="portfolio-section">
-    <h2 class="section-title">
-        <span class="section-title-line"></span>
-        Latest Write-ups
-        <a href="/post/" class="section-link">All Posts →</a>
-    </h2>
-
-    {{ $pages := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
-    {{ $filtered := where $pages "Params.hidden" "!=" true }}
-    <section class="article-list article-list--homepage">
-        {{ range first 3 $filtered }}
-            {{ partial "article-list/default" . }}
-        {{ end }}
-    </section>
 </section>
 
 {{- partial "footer/footer" . -}}

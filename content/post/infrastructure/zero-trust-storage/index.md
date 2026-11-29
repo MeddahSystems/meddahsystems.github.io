@@ -1,7 +1,7 @@
 ---
 title: "Zero-Trust Distributed Storage System"
 date: 2026-05-01
-draft: false
+draft: true
 tags: ["Cryptography", "Go", "Java", "Zero Trust", "libsodium", "ABE", "JWT"]
 categories: ["infrastructure"]
 description: "A mini-IPFS with AES-256-GCM encryption, Merkle DAG integrity, 3-node replication, and Attribute-Based Encryption access control."

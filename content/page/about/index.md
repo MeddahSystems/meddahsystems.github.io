@@ -1,40 +1,24 @@
 ---
 title: "About"
+description: "Mohamed Meddah — Application, API & Cloud Security Researcher, Systems Engineer, and M.E. Candidate in Cybersecurity."
 ---
 
-### The Foundation
+### Background & Approach
 
-Cybersecurity came through infrastructure. Before learning the offensive side of systems, 
-I learned how they were built, managing servers, configuring networks, 
-troubleshooting production environments. That background changed how 
-I read attack surfaces: I look for what's trusted, what's assumed, and what 
-nobody thought to question.
+Cybersecurity came through infrastructure. Before studying offensive security, I spent time building networks, managing Linux and Windows servers, configuring firewalls, and troubleshooting production environments. That foundation shapes how I read attack surfaces: I look for what is implicitly trusted, what is assumed between layers, and what breaks when those assumptions are tested.
 
-### Where I'm Headed
+I am currently a **Master of Engineering (M.E.) Candidate in Cybersecurity & Network Infrastructure** at EMSI Marrakech, building on a **Specialized Technician Diploma in Networks & Systems Administration** (ISTA / OFPPT). My work bridges systems engineering and manual application security—moving from network protocols and cloud infrastructure to API authorization logic and agentic security tooling.
 
-The goal is to be genuinely good at the full stack, from on-premises 
-infrastructure to cloud architecture, from exploitation to detection. Not 
-surface-level familiar with everything, but deeply capable across the 
-offensive and defensive boundary. That takes time and I'm not in a rush 
-to pretend otherwise.
+### Research & Engineering Work
 
-Right now that means cloud security research, privilege escalation tooling, 
-and active researcher on HackerOne, Intigriti, and Bugcrowd. 
-Confirmed findings on production targets. Learning something new on every 
-program.
-
-### Why Research
-
-Not just for the money. Because a well-chained attack against a real production 
-system is one of the most honest technical puzzles that exists. Either it 
-works or it doesn't. The target doesn't grade on effort.
-
-That honesty is what keeps it interesting. Security is one of the few fields 
-where staying shallow gets punished quickly and going deep always pays off. 
-That's the only environment worth working in.
+* **Agentic Security Tooling ([PRAETOR](/page/resume/)):** Built a 37-module (~11.7k LOC) Python research harness on top of Strix with a 13-stage resumable pipeline, 33 scoped MCP tools, blind live validation, a reportability gate, and cross-run memory—driven by **Offsecpsy**, a 23-playbook offensive-security methodology. Across 24 test runs, it produced 35 validation records and four validated, report-ready findings (`CWE-647`, `CWE-306`, `CWE-639`, `CWE-918`).
+* **Production Vulnerability Research:** Active researcher on HackerOne, Intigriti, and Bugcrowd with confirmed findings across SaaS, e-commerce, and advertising infrastructure—including a CVSS 9.1 Django `DEBUG` credential-leak-to-BOLA chain, OAuth `redirect_uri` account takeover, and Host-header SSRF into an internal Kubernetes microservice.
+* **Cloud & Infrastructure Engineering:** Designed and hardened hybrid Azure architectures (Terraform IaC, Ansible CIS benchmarks, Wazuh SIEM, Keycloak SSO/OIDC, WireGuard), built an EVPN/VXLAN Spine-Leaf fabric in FRRouting/GNS3, and engineered a 13-technique MITRE ATT&CK adversary simulation and Sentinel KQL detection lab.
 
 ### This Site
 
-A working log. Write-ups, tooling, notes... things worth documenting because 
-they taught me something non-obvious. Nothing published until it's worth 
-reading.
+This site serves as a public research archive and engineering lab notebook—documenting reproducible vulnerability research, infrastructure walkthroughs, and methodology notes.
+
+* [Demonstration Security Assessment](/sample-report/) — Sanitized 20-page sample penetration test deliverable.
+* [Engineering Labs](/projects/) — Infrastructure, detection, DevSecOps, and cryptography architectures.
+* [About & CV](/page/resume/) — Full technical track, experience, and downloadable English/French CVs.
